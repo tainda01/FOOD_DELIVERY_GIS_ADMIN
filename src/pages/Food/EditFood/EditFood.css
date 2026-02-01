@@ -1,0 +1,92 @@
+/* Tổng thể */
+.edit-food {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Tiêu đề */
+.edit-food h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* Input và textarea */
+.edit-food input,
+.edit-food select,
+.edit-food textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Hover focus input */
+.edit-food input:focus,
+.edit-food select:focus,
+.edit-food textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 8px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Dropdown */
+.edit-food select {
+  cursor: pointer;
+  background-color: #f9f9f9;
+}
+
+/* Nút Thêm & Cập nhật */
+.edit-food button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.edit-food button:hover {
+  background-color: #0056b3;
+}
+
+/* Phần danh sách kích cỡ món ăn */
+.size-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.size-item input {
+  flex: 1;
+}
+
+/* Nút xóa size */
+.size-item button {
+  background-color: #dc3545;
+  font-size: 14px;
+}
+
+.size-item button:hover {
+  background-color: #b02a37;
+}
+
+/* Hiệu ứng form */
+.edit-food form {
+  display: flex;
+  flex-direction: column;
+}

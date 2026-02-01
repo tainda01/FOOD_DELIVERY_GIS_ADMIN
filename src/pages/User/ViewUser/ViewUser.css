@@ -1,0 +1,87 @@
+/* Căn giữa giao diện */
+.user-view {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Tiêu đề */
+.user-view h2, .user-view h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Hiển thị Avatar */
+.avatar-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.user-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #007bff;
+    transition: transform 0.3s ease;
+}
+
+.user-avatar:hover {
+    transform: scale(1.1);
+}
+
+/* Thông tin người dùng */
+.user-view p {
+    font-size: 16px;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* Danh sách đơn hàng */
+.order-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.order-item {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.order-item p {
+    margin: 5px 0;
+}
+
+/* Nút quay lại */
+.user-view button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.user-view button:hover {
+    background-color: #0056b3;
+}
+
+/* Khi không có đơn hàng */
+.no-orders {
+    color: #888;
+    font-style: italic;
+}

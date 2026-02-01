@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Outfit;
+}
+
+body{
+  min-height: 100vh;
+  background-color: #fcfcfc;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+hr{
+  border: none;
+  height: 1px;
+  background-color: #a9a9a9;
+}
+
+.app-content{
+  display: flex;
+}
+
+.flex-col{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cursor{
+  cursor: pointer;
+}
+
+.button-action{
+  margin-right: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea, select, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.action-view-btn{
+  border-radius: 2px;
+  margin-right: 5px;
+  border: none;
+  padding: 10px;
+  background-color: aqua;
+  color:black;
+}
+
+.action-remove-btn{
+  border-radius: 2px;
+  margin-right: 5px;
+  border: none;
+  padding: 10px;
+  background-color: tomato;
+  color:rgb(4, 4, 4);
+}
+
+.action-edit-btn{
+  border-radius: 2px;
+  margin-right: 5px;
+  border: none;
+  padding: 10px;
+  background-color: yellowgreen;
+  color:black;
+}

@@ -1,0 +1,66 @@
+.list-servicearea-format{
+    display: grid;
+    grid-template-columns: 1fr 3fr 0.5fr 0.5fr ;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 1px solid #cacaca;
+    font-size: 13px;
+}
+
+.list-servicearea-format.title{
+    background-color: #f9f9f9;
+}
+
+.list-servicearea-format img{
+    width: 50px;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 50%;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+  }
+  
+  .modal-content button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .action-view-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  
+@media (max-width:600px) {
+    .list-servicearea-format{
+        grid-template-columns: 1fr 3fr 1fr;
+        gap: 15px;
+    }
+    .list-servicearea-format.title{
+        display: none;
+    }
+}
+
+
+
